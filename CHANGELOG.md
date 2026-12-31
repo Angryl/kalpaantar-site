@@ -2,6 +2,11 @@
 
 Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.2.0] - 2026-12-31
+
+### Added
+- `/padharo/`: a self-contained seasonal greeting page. Not linked from the site, marked `noindex`, and left out of `sitemap.xml` on purpose.
+
 ## [1.1.0] - 2026-12-08
 
 ### Changed
